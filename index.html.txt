@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR RoHS Awareness App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #1a73e8;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #0d47a1;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px;
+            background: white;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #1a73e8;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #1a73e8;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        footer {
+            margin-top: 20px;
+            padding: 20px;
+            text-align: center;
+            background: #0d47a1;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>AR RoHS Awareness App</h1>
+    <p>Using Digital Tools for Responsible Innovation</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#rohs">What is RoHS?</a>
+    <a href="#arapp">AR App Concept</a>
+    <a href="#features">Features</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>
+        This project uses Augmented Reality (AR) to help people understand harmful
+        substances in electronics and follow RoHS guidelines.
+    </p>
+</section>
+
+<section id="rohs">
+    <h2>What is RoHS?</h2>
+    <p>
+        RoHS stands for <b>Restriction of Hazardous Substances</b>.  
+        It restricts harmful materials like:
+    </p>
+    <ul>
+        <li>Lead (Pb)</li>
+        <li>Mercury (Hg)</li>
+        <li>Cadmium (Cd)</li>
+        <li>Hexavalent Chromium</li>
+        <li>Polybrominated Biphenyls (PBB)</li>
+        <li>Polybrominated Diphenyl Ethers (PBDE)</li>
+    </ul>
+</section>
+
+<section id="arapp">
+    <h2>AR App Concept</h2>
+    <p>
+        The AR app allows users to scan old electronic devices using their phone camera.  
+        It shows:
+    </p>
+    <ul>
+        <li>Possible harmful substances</li>
+        <li>Whether the device meets RoHS</li>
+        <li>Safe disposal methods</li>
+        <li>Animated 3D pop-ups explaining hazards</li>
+    </ul>
+</section>
+
+<section id="features">
+    <h2>App Features</h2>
+    <ul>
+        <li>AR scanning of electronics</li>
+        <li>Interactive learning modules</li>
+        <li>Material safety score</li>
+        <li>Quizzes for students</li>
+        <li>Recycling location suggestions</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>If you want to know more about the project, contact:</p>
+    <p><b>Email:</b> arrohsteam@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 AR RoHS Awareness Project</p>
+</footer>
+
+</body>
+</html>
